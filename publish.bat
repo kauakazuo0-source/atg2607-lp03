@@ -1,10 +1,10 @@
 @echo off
-:: Script de publicação automática para o repositório fono-2605
+:: Script de publicação automática para o repositório atg2607-lp03
 :: Desenvolvido pelo DevOps / Arquiteto de Software
 
 echo ====================================================
 echo Preparando para publicar no GitHub...
-echo Repositorio Remoto: https://github.com/fabiotoniati/fono-2605.git
+echo Repositorio Remoto: https://github.com/kauakazuo0-source/atg2607-lp03.git
 echo ====================================================
 echo.
 
@@ -37,7 +37,7 @@ if %errorlevel% equ 0 (
     echo.
     echo ====================================================
     echo [SUCESSO] Seu projeto foi publicado com sucesso!
-    echo Acesse: https://github.com/fabiotoniati/fono-2605
+    echo Acesse: https://github.com/kauakazuo0-source/atg2607-lp03
     echo ====================================================
 ) else (
     echo.
